@@ -31,6 +31,9 @@ bld/
 publish/
 publish-standalone/
 
+# Distribution files
+*.zip
+
 # User-specific files
 *.config
 config.json
